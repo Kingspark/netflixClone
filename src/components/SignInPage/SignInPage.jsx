@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Footer from '../Footer/Footer'
-import logo from '../../assets/ImagesForInitialUse/image/logo.png'
+import logo from '../../assets/reelora-mark.svg'
 import loginBackground from '../../assets/ImagesForInitialUse/image/login.jpg'
 import { footerColumns } from '../../data/catalog'
 import { authApi } from '../../services/apiService'
@@ -48,8 +48,8 @@ export default function SignInPage({ onBackHome, onBrowse, onAuthSuccess }) {
       <div className={styles.overlay}></div>
 
       <header className={styles.topBar}>
-        <button type="button" className={styles.brandLink} onClick={onBackHome} aria-label="StreamVault home">
-          <img src={logo} alt="StreamVault" className={styles.brandLogo} />
+        <button type="button" className={styles.brandLink} onClick={onBackHome} aria-label="Reelora home">
+          <img src={logo} alt="Reelora" className={styles.brandLogo} />
         </button>
 
         <div className={styles.topBarActions}>
@@ -65,7 +65,11 @@ export default function SignInPage({ onBackHome, onBrowse, onAuthSuccess }) {
       <main className={styles.contentShell}>
         <section className={styles.signInCard}>
           <h1>{mode === 'signin' ? 'Sign In' : 'Create Account'}</h1>
-          <p>Sign in to your StreamVault account to continue watching.</p>
+          <p>
+            {mode === 'signin'
+              ? 'Sign in to your Reelora account to continue exploring.'
+              : 'Create your Reelora account to start exploring.'}
+          </p>
 
           {success ? <p className={styles.successMsg}>{success}</p> : null}
           {error ? <p className={styles.errorMsg}>{error}</p> : null}
@@ -101,7 +105,7 @@ export default function SignInPage({ onBackHome, onBrowse, onAuthSuccess }) {
           <div className={styles.cardFooter}>
             <p>
               {mode === 'signin' ? (
-                <>New to StreamVault?{' '}
+                <>New to Reelora?{' '}
                   <button type="button" onClick={() => { setMode('register'); setError('') }}>Create an account</button>
                 </>
               ) : (

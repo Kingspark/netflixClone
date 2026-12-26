@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Icon from '../Icon/Icon'
-import logo from '../../assets/ImagesForInitialUse/image/logo.png'
+import logo from '../../assets/reelora-mark.svg'
 import styles from './NavBar.module.css'
 
 const navItems = [
@@ -21,7 +21,7 @@ export default function NavBar({ searchQuery = '', onSearchQueryChange = () => {
   return (
     <header className={styles.topNav}>
       <div className={styles.navLeft}>
-        <a href="#" className={styles.brandLink} aria-label="StreamVault home">
+        <a href="#" className={styles.brandLink} aria-label="Reelora home">
           <img src={logo} alt="" className={styles.brandLogo} />
         </a>
 

@@ -1,4 +1,4 @@
--- StreamVault database schema
+-- Reelora database schema
 -- Run once against your MySQL database:
 --   mysql -h HOST -u USER -p DATABASE < schema.sql
 

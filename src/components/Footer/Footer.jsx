@@ -33,14 +33,13 @@ export default function Footer({ columns }) {
 
       <div className={styles.legalBlock}>
         <p className={styles.legalPrimary}>
-          StreamVault is a front-end learning project &mdash; not affiliated with or endorsed by Netflix, Inc.
-          All Netflix trademarks and brand assets are the property of Netflix, Inc.
+          Reelora is an independent movie and TV discovery project built for learning and portfolio use.
         </p>
         <p className={styles.legalSecondary}>
           Movie &amp; TV data provided by{' '}
           <a href="https://www.themoviedb.org" target="_blank" rel="noreferrer">TMDB</a>.
           {' '}This product uses the TMDB API but is not endorsed or certified by TMDB.
-          {' '}&copy; {new Date().getFullYear()} StreamVault &mdash; Built for educational &amp; portfolio purposes only.
+          {' '}&copy; {new Date().getFullYear()} Reelora &mdash; Built for educational &amp; portfolio purposes only.
         </p>
       </div>
     </footer>

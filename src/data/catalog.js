@@ -15,7 +15,7 @@ const movies = resourceMovies.map((movie) => ({
 export const rows = [
   {
     key: 'popular',
-    title: 'Popular on StreamVault',
+    title: 'Popular on Reelora',
     subtitle: 'A quick run-through of the titles people are pressing play on right now.',
     items: [movies[0], movies[1], movies[2], movies[3], movies[4], movies[5]],
   },

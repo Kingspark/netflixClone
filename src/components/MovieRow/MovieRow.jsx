@@ -81,8 +81,8 @@ export default function MovieRow({ row, activeCardId, defaultCardId, onActiveCar
                         aria-label={likedIds.has(String(movie.id)) ? `Unlike ${movie.title}` : `Like ${movie.title}`}
                         onClick={() => onToggleLike(movie)}
                         style={{
-                          color: likedIds.has(String(movie.id)) ? '#e50914' : undefined,
-                          borderColor: likedIds.has(String(movie.id)) ? '#e50914' : undefined,
+                          color: likedIds.has(String(movie.id)) ? '#39d6c3' : undefined,
+                          borderColor: likedIds.has(String(movie.id)) ? '#39d6c3' : undefined,
                         }}
                       >
                         <Icon

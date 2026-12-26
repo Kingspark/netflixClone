@@ -4,7 +4,7 @@ import { movies } from '../../data/movies'
 import { loadTrendingTitles } from '../../services/movieService'
 import Footer from '../Footer/Footer'
 import Icon from '../Icon/Icon'
-import logo from '../../assets/ImagesForInitialUse/image/logo.png'
+import logo from '../../assets/reelora-mark.svg'
 import loginBackground from '../../assets/ImagesForInitialUse/image/login.jpg'
 import styles from './LandingPage.module.css'
 
@@ -33,13 +33,13 @@ const features = [
 
 const faqs = [
   {
-    question: 'What is StreamVault?',
+    question: 'What is Reelora?',
     answer:
-      'StreamVault is a Netflix UI clone built with React as a front-end learning and portfolio project. It is not affiliated with or endorsed by Netflix, Inc.',
+      'Reelora is a movie and TV discovery experience built with React for learning and portfolio use.',
   },
   {
     question: 'Is this a real streaming service?',
-    answer: 'No. StreamVault is a UI practice project. No real accounts, payments, or subscriptions exist.',
+    answer: 'No. Reelora is a discovery project. It does not provide video playback, payments, or subscriptions.',
   },
   {
     question: 'Where does the content data come from?',
@@ -67,8 +67,8 @@ export default function LandingPage({ onSignIn, onBrowse }) {
   return (
     <div className={styles.page}>
       <header className={styles.topBar}>
-        <a href="#" className={styles.brandLink} aria-label="StreamVault home">
-          <img src={logo} alt="StreamVault" className={styles.brandLogo} />
+        <a href="#" className={styles.brandLink} aria-label="Reelora home">
+          <img src={logo} alt="Reelora" className={styles.brandLogo} />
         </a>
 
         <div className={styles.topBarActions}>
@@ -87,9 +87,9 @@ export default function LandingPage({ onSignIn, onBrowse }) {
 
         <div className={styles.heroContent}>
           <p className={styles.heroEyebrow}>Explore movies, TV shows, and more</p>
-          <h1>Stream smart. Watch everywhere.</h1>
+          <h1>Reelora. Find your next favorite.</h1>
           <p className={styles.heroCopy}>
-            Ready to explore? Enter your email to get started with StreamVault.
+            Ready to explore? Enter your email to get started with Reelora.
           </p>
 
           <form className={styles.emailForm} onSubmit={(event) => { event.preventDefault(); onSignIn() }}>

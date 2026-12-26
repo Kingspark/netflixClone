@@ -22,8 +22,11 @@ const app = express()
 // Hostinger's Node.js app manager (Passenger/LiteSpeed) assigns the port via
 // process.env.PORT — fall back to API_PORT/5001 for local dev.
 const PORT = process.env.PORT ?? process.env.API_PORT ?? 5001
+const defaultOrigin = process.env.PORT
+  ? 'https://reelora.antenehalemayehu.com'
+  : 'http://localhost:4000'
 
-app.use(cors({ origin: process.env.CORS_ORIGIN ?? 'http://localhost:4000' }))
+app.use(cors({ origin: process.env.CORS_ORIGIN ?? defaultOrigin }))
 app.use(express.json())
 
 // These handlers use a plain (req, res) signature — Express calls them directly
@@ -47,5 +50,5 @@ app.use((req, res, next) => {
 })
 
 app.listen(PORT, () => {
-  console.log(`\n  ✦ StreamVault server running at http://localhost:${PORT}\n`)
+  console.log(`\n  ✦ Reelora server running at http://localhost:${PORT}\n`)
 })

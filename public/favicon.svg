@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#141414"/>
-  <!-- Play button icon -->
-  <polygon points="22,16 22,48 50,32" fill="#E50914"/>
+  <rect width="64" height="64" rx="14" fill="#102b31"/>
+  <path d="M21 47V17h12c8 0 12 4 12 10 0 5-3 9-8 10l11 10H37L27 37v10h-6Zm6-16h6c4 0 6-1 6-4s-2-4-6-4h-6v8Z" fill="#39d6c3"/>
+  <path d="m39 37 9 10h-9l-7-7 7-3Z" fill="#f4a261"/>
 </svg>

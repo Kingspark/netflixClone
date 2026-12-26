@@ -51,7 +51,7 @@
 
 .signInButton,
 .getStartedButton {
-  background: #e50914;
+  background: #087f83;
   color: #fff;
   font-weight: 800;
   border-radius: 999px;
@@ -260,7 +260,7 @@
   font-size: 1.1rem;
   font-weight: 900;
   font-style: italic;
-  color: #e50914;
+  color: #39d6c3;
   line-height: 1;
   font-family: var(--font-heading);
   pointer-events: none;
@@ -304,7 +304,7 @@
   align-items: center;
   justify-content: center;
   margin-bottom: 26px;
-  background: linear-gradient(135deg, #e50914, #ff6a00);
+  background: linear-gradient(135deg, #087f83, #39d6c3);
   font-weight: 800;
 }
 

@@ -1,15 +1,13 @@
-# StreamVault — Netflix UI Clone (Learning Project)
+# Reelora
 
-> **Disclaimer:** This project is a front-end UI clone built solely for **learning and portfolio purposes**.
-> It is **not affiliated with, endorsed by, or sponsored by Netflix, Inc.**
-> All Netflix trademarks, logos, and brand assets belong to Netflix, Inc.
+> Reelora is a movie and TV discovery experience built for learning and portfolio use.
 > Movie and TV data is provided by [TMDB](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ---
 
 ## Overview
 
-StreamVault is a pixel-faithful Netflix UI clone built with **React 19** and **Vite**. It replicates the Netflix browsing experience — landing page, sign-in flow, browse page with scrollable movie rows, hover card expansion, live search, and a title detail modal — while sourcing real-time content from the TMDB API.
+Reelora is a movie and TV discovery app built with **React 19** and **Vite**. It includes a landing page, sign-in flow, browse page with scrollable title rows, hover card expansion, live search, and a title detail modal, with content sourced from the TMDB API.
 
 This project was built to practise and showcase:
 
@@ -62,8 +60,8 @@ This project was built to practise and showcase:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/streamvault.git
-cd streamvault
+git clone https://github.com/YOUR_USERNAME/reelora.git
+cd reelora
 
 # 2. Install dependencies
 npm install
@@ -130,8 +128,16 @@ process handles everything — no separate static host needed.
 
 ### Hostinger (Node.js App via hPanel)
 
+The `deploy` branch is what goes live; `main` is for development. To release,
+fast-forward `deploy` to `main`:
+
+```bash
+git push origin main:deploy
+```
+
 1. Push this repo to GitHub.
 2. In hPanel, create a **Node.js App**:
+   - **Git branch:** `deploy`
    - **Application root:** the folder containing `server.js` and `package.json`
    - **Application startup file:** `server.js`
    - **Node version:** any current LTS
@@ -155,7 +161,6 @@ process handles everything — no separate static host needed.
 
 ## Attribution & Credits
 
-- UI design inspired by [Netflix](https://www.netflix.com) — all trademarks belong to Netflix, Inc.
 - Movie and TV data provided by [The Movie Database (TMDB)](https://www.themoviedb.org)
 - Built as part of the **Evangadi Phase 4** front-end curriculum
 
